@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #2a0f13;
+  color: #ffeaea;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(180deg, #3b1117, #2a0f13);
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 5px;
+}
+
+header p {
+  opacity: 0.8;
+  font-size: 1.1em;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.item {
+  background-color: #3e1a20;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.item:hover {
+  transform: translateY(-6px);
+}
+
+.item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.text {
+  padding: 15px;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 1.1em;
+}
+
+p {
+  margin: 0;
+  opacity: 0.85;
+  font-size: 0.95em;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.currency-inside {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.currency-inside select {
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid #fff3;
+  background-color: #3e1a20;
+  color: #ffeaea;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23ffeaea' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 10px 6px;
+}
+
+
+.order-btn {
+  padding: 7px 16px;
+  background-color: #6f2028;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.order-btn:hover {
+  background-color: #a52a36;
+}

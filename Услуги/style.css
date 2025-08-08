@@ -1,0 +1,202 @@
+*{
+    margin: 10px;
+    padding: 0;
+   background-color: #3B181E;
+}
+
+.div1 h1{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: "Lobster", sans-serif;
+    font-weight: 200;
+}
+.div1 hr {
+  width: 200px;
+  height: 1px;
+  top: 50px;
+  right: 450px;
+}
+.div1 h6 {
+width: 20px;
+height: 20px;
+}
+.div1 img{
+    width: 600px;
+    height: 400px;
+
+}
+.div1 p{
+    width: 500px;
+    height: 500px;
+    position: relative;
+    left: 900px;
+    bottom: 300px;
+    color: white;
+    font-size: 20px;
+    font-family: "Lobster", sans-serif;
+}
+.div1 h2{
+    color: white;
+    height: 100px;
+    position: relative;
+    top: 20px;
+    font-family: "Lobster", sans-serif;
+}
+
+.div2 img{
+    width: 600px;
+    height: 400px;
+    margin-top: -500px;
+    position: relative;
+    left: 800px;
+}
+.div2 p{
+    width: 500px;
+    height: 500px;
+    position: relative;
+    bottom: 300px;
+    color: white;
+    font-size: 20px;
+    font-family: "Lobster", sans-serif;
+}
+.div2 h2{
+    position: relative;
+    bottom: 400px;
+    left: 1000px;
+    color: white;
+    height: 100px;
+    font-family: "Lobster", sans-serif;
+}
+
+.div3 img{
+    width: 600px;
+    height: 400px;
+    margin-top: -700px;
+}
+.div3 p{
+    width: 500px;
+    height: 500px;
+    position: relative;
+    left: 900px;
+    bottom: 350px;
+    color: white;
+    font-size: 20px; 
+    font-family: "Lobster", sans-serif;   
+}
+.div3 h2{
+    position: relative;
+    bottom: 400px;
+    height: 100px;
+    color: white;
+    font-family: "Lobster", sans-serif;
+}
+
+.div4 img{
+    width: 600px;
+    height: 400px;
+    margin-top: -500px;
+    position: relative;
+    left: 800px;
+}
+.div4 p{
+    width: 500px;
+    height: 500px;
+    position: relative;
+    bottom: 350px;
+     color: white;
+     font-size: 20px;
+     font-family: "Lobster", sans-serif;
+}
+.div4 h2{
+    position: relative;
+    bottom: 400px;
+    left: 1000px;
+     color: white;
+     height: 100px;
+     font-family: "Lobster", sans-serif;
+}
+
+.div5 img{
+    width: 600px;
+    height: 400px;
+    margin-top: -700px;
+}
+.div5 p{
+    width: 500px;
+    height: 500px;
+    position: relative;
+    left: 900px;
+    bottom: 250px;
+     color: white;
+     font-size: 20px;
+     font-family: "Lobster", sans-serif;
+}
+.div5 h2{
+    position: relative;
+    bottom: 400px;
+     color: white;
+     height: 100px;
+     font-family: "Lobster", sans-serif;
+}
+.div7{
+   position: relative;
+   left: 950px;
+   bottom: 200px;
+   font-size: 15px;
+}
+.div6{
+    font-size: 10px;
+    position: relative;
+    bottom: 40px;
+}
+.div8 p{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 100px;
+    bottom: 435px;
+    font-size: 50px;
+    font-weight: 1000px;
+}
+.div8 h2{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: 30px;
+    bottom: 455px;
+    color: yellow;
+    font-size:50px ;
+}
+.div8 h1{
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 70px;
+    bottom: 240px;
+}
+footer{
+    color: white;
+    position: relative;
+    bottom: 170px;
+}
+.div8 span{
+    margin-top: 200px;
+}
+.cvetcoff{
+    display: flex;
+}
+.FF{color: yellow;}
+.cvetcoff{
+    position: relative;
+    left: 570px;
+    bottom: 660px;
+    font-size: 40px;
+}
+.div8 h1{
+    position: relative;
+    right: 20px;
+    bottom: 670px;
+    letter-spacing: 5px;
+}

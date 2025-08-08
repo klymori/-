@@ -1,0 +1,491 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Forum", serif;
+}
+body {
+  background-color: #3b181e;
+  overflow-x: hidden;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+header {
+  background-image: url(./image/Mask\ Group.jpg);
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+  color: white;
+  font-family: "Forum", serif;
+  padding-top: 30px;
+  padding-left: 15px;
+}
+.header p {
+  color: white;
+  padding-top: 40px;
+}
+li {
+  list-style: none;
+  font-size: 20px;
+}
+li a{
+  color: white;
+  text-decoration: none;
+}
+.logo {
+  padding-top: 10px;
+}
+.flower img {
+  width: 140px;
+  height: 60px;
+  padding-top: 5px;
+  padding-left: 70px;
+}
+.hero h1 {
+  color: white;
+  font-size: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 120px;
+  font-family: "Forum", serif;
+  font-weight: 400;
+}
+.hero button {
+  color: white;
+  width: 190px;
+  height: 40px;
+  background: none;
+  border: 1px solid white;
+  font-family: "Forum", serif;
+  margin-left: 690px;
+  margin-top: 80px;
+  font-size: 15px;
+}
+.icon {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  margin-left: 70px;
+  margin-top: 30px;
+}
+.icons p {
+  color: white;
+  width: 162px;
+  height: 22px;
+  margin-left: 1350px;
+  margin-top: -100px;
+  transform: rotate(90deg);
+  font-family: "Forum", serif;
+  font-size: 20px;
+}
+.strelka img {
+  margin-left: 1422px;
+  margin-top: 90px;
+}
+.catalog p {
+  color: white;
+  font-size: 30px;
+  font-family: "Forum", serif;
+  margin-left: 650px;
+  margin-top: 130px;
+}
+.catalog hr {
+  width: 86px;
+  margin-left: 710px;
+  margin-top: 30px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 100px;
+  margin-left: 60px;
+}
+.card {
+  border-radius: 8px;
+  padding: 20px;
+  border: 2px solid #423a3c;
+}
+.card img {
+  width: 400px;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+.card p {
+  margin: 0;
+  color: white;
+  font-family: "Forum", serif;
+  font-size: 16px;
+}
+.discount-order {
+  color: white;
+  margin: 200px;
+}
+.discount-order img {
+  margin-left: 500px;
+  border: 1px solid #423a3c;
+  width: 700px;
+  height: 410px;
+}
+
+.discount-order h1 {
+  font-family: "Forum", serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin-top: -400px;
+}
+.discount-order hr {
+  width: 400px;
+  margin-left: 10px;
+  margin-top: 30px;
+}
+.discount-order button {
+  color: white;
+  width: 190px;
+  height: 40px;
+  background: none;
+  border: 1px solid white;
+  /* margin-left: 10px; */
+  margin-top: 80px;
+  font-size: 15px;
+  font-family: "Forum", serif;
+}
+.discount-order p {
+  width: 450px;
+  font-size: 20px;
+  color: white;
+  font-size: 20px;
+  font-family: "Forum", serif;
+  margin-top: 30px;
+}
+.boxes {
+  color: white;
+}
+.boxes img {
+  width: 700px;
+  height: 800px;
+  margin-left: 50px;
+}
+.comp-box h1 {
+  font-family: "Forum", serif;
+  font-size: 50px;
+  font-weight: 200;
+  padding-left: 900px;
+  margin-top: -700px;
+}
+.comp-box hr {
+  width: 500px;
+  margin-left: 900px;
+  margin-top: 30px;
+}
+.comp-box p {
+  width: 450px;
+  font-size: 20px;
+  color: white;
+  font-size: 20px;
+  font-family: "Forum", serif;
+  margin-top: 30px;
+  margin-left: 900px;
+}
+.comp-box button {
+  color: white;
+  width: 190px;
+  height: 40px;
+  background: none;
+  border: 1px solid white;
+  margin-left: 900px;
+  margin-top: 30px;
+  font-size: 15px;
+  font-family: "Forum", serif;
+}
+.flowers{
+  margin-left: 850px;
+  margin-top: 50px;
+}
+.flowers img {
+  width: 100px;
+  height: 100px;
+}
+.gift-cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.gc-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 160px;
+}
+.gc-main h2 {
+  color: white;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+.gc-main hr {
+  width: 80px;
+  margin-top: 10px;
+}
+.sup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.sup h2 {
+  color: white;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+.sup hr {
+  width: 80px;
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+.sup-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.fhr {
+  color: rgba(255, 255, 255, 0.5);
+}
+.fhr hr {
+    margin-top: 200px;
+    margin-bottom: 15px;
+}
+.fspan {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.fspan span {
+  font-weight: 100;
+  margin: 15px 40px;
+}
+.flogos img {
+  margin: 0 20px;
+}
+.flogos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 414px) {
+  header {
+    height: 400px;
+    background-position: center;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    padding: 0;
+  }
+
+  .flower img {
+    width: 100px;
+    height: auto;
+    padding: 0;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    margin-top: 20px;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .hero button {
+    margin: 20px auto 0 auto;
+    display: block;
+  }
+
+  .icon, .icons, .strelka {
+    display: none;
+  }
+
+  .catalog p {
+    font-size: 20px;
+    text-align: center;
+    margin: 30px 0 10px 0;
+  }
+
+  .catalog hr {
+    margin: 10px auto;
+  }
+
+  .cards {
+    margin: 20px auto;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .card img {
+    width: 100%;
+  }
+
+  .discount-order {
+    margin: 20px;
+    text-align: center;
+  }
+
+  .discount-order img {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .discount-order h1 {
+    font-size: 20px;
+    margin: 20px 0 10px 0;
+  }
+
+  .discount-order hr {
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .discount-order p {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .discount-order button {
+    margin-top: 20px;
+  }
+
+  .boxes img {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .comp-box {
+    text-align: center;
+  }
+
+  .comp-box h1 {
+    font-size: 24px;
+    margin: 20px auto 10px auto;
+    padding: 0;
+  }
+
+  .comp-box hr {
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .comp-box p {
+    margin: 10px auto;
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .comp-box button {
+    display: block;
+    margin: 20px auto;
+  }
+
+  .flowers {
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .flowers img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .gift-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .gc-main h2,
+  .sup h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .gc-main hr,
+  .sup hr {
+    margin: 10px auto;
+  }
+
+  .sup-img {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .fspan {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .flogos {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .fhr hr {
+    margin: 50px 0 15px 0;
+  }
+}
+.burger {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* на мобильных показываем бургер и скрываем меню */
+@media (max-width: 414px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    width: 200px;
+    padding: 10px;
+    gap: 10px;
+    z-index: 100;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+}
